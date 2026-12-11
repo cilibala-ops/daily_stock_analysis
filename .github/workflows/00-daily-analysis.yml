@@ -601,7 +601,7 @@ jobs:
       
       - name: 上传分析报告
         uses: actions/upload-artifact@v6
-        if: always()
+        if: ${{ false }} # 此公开仓库不再上传日报和日志压缩包
         with:
           name: analysis-reports-${{ github.run_number }}
           path: |
